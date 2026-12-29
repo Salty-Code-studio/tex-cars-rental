@@ -230,6 +230,12 @@ h2.title { font-family: var(--font-display); font-size: var(--fs-h2); letter-spa
 .daterange__count { margin-top: .55rem; font-size: .85rem; font-weight: 700; color: var(--brand-blue); display: inline-flex; align-items: center; gap: .4rem; }
 .daterange__count[hidden] { display: none; }
 .daterange__count::before { content: "🚗"; }
+/* Phones: native date fields are wider than half the form, which pushed it off screen. */
+@media (max-width: 460px) {
+  .inquiry > *, .inquiry__form > *, .daterange__cell { min-width: 0; }
+  .daterange { grid-template-columns: 1fr; }
+  .daterange__arrow { display: none; }
+}
 .form__msg { font-size: .9rem; font-weight: 600; min-height: 1.2em; }
 .form__msg.ok { color: var(--brand-blue); }
 .form__msg.err { color: var(--brand-orange); }

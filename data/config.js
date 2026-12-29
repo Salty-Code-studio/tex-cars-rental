@@ -18,7 +18,8 @@
    3. Smoke-test all four languages after the flip.
    ============================================ */
 window.TEX_CONFIG = {
-  bookingEnabled: true,
+  // Off since 2026-12-29: customers book on WhatsApp, the desk enters it in the portal.
+  bookingEnabled: false,
   // Where the booking app lives. LIVE on the branded domain since the
   // 2026-08-18 zone cutover. Reservation mode: reserve online, pay at pickup.
   bookingUrl: "https://app.tex-cars.com",
